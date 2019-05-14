@@ -1,3 +1,4 @@
+本次主要学习到了使用引用&来改变map中的值，如何用c语言读取一行gets，读取文件，消除一行，消除行尾的\n
 ```C++
 //#include <iostream>
 //#include <fstream>

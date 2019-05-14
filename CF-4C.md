@@ -67,7 +67,7 @@ int main() {
     fp = fopen("test.txt","r");
 
     fscanf(fp,"%d", &N);
-    fgets(buf,MAX_LINE,fp);
+    fgets(buf,MAX_LINE,fp);  //to cut the first line 
     for (int i = 0; i < N; ++i) {
         fgets(buf,MAX_LINE,fp);
         buf[strlen(buf)-1]=0;  //cut \n for each line

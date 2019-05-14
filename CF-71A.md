@@ -26,7 +26,7 @@ int main()
         fin >> a[i];
         if(a[i].size()>10)
             change(a[i]);
-        cout << a[i]<<' ';
+        cout << a[i]<<endl;
     }
     return 0;
 }
